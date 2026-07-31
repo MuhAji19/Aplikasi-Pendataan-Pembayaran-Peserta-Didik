@@ -1,0 +1,15 @@
+.idea/
+
+.vscode/
+
+# Backend
+app-keuangan/target/
+
+# Frontend
+frontend-keuangan/node_modules/
+frontend-keuangan/build/
+
+*.log
+
+.DS_Store
+Thumbs.db
